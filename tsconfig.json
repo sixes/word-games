@@ -1,0 +1,11 @@
+{
+	"extends": "$app/tsconfig",
+	"include": ["src", "tests", "scripts", "*"],
+	"exclude": ["src/service-worker.ts", "tests/e2e"],
+	"compilerOptions": {
+		"strict": true,
+		"skipLibCheck": true,
+		"allowImportingTsExtensions": true,
+		"noEmit": true
+	}
+}

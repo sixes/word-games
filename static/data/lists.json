@@ -1,0 +1,52 @@
+[
+ {
+  "id": "ngsl",
+  "name": "NGSL",
+  "zh": "通用核心词",
+  "blurb": "The 2,809 words that cover about 92% of general English.",
+  "count": 2809,
+  "bandSize": 500,
+  "bands": 6,
+  "source": "https://www.newgeneralservicelist.com/new-general-service-list"
+ },
+ {
+  "id": "ngsl_s",
+  "name": "NGSL-Spoken",
+  "zh": "口语核心词",
+  "blurb": "721 words that cover about 90% of unscripted spoken English.",
+  "count": 720,
+  "bandSize": 250,
+  "bands": 3,
+  "source": "https://www.newgeneralservicelist.com/ngsl-spoken"
+ },
+ {
+  "id": "nawl",
+  "name": "NAWL",
+  "zh": "学术词",
+  "blurb": "957 academic words that sit on top of the NGSL.",
+  "count": 957,
+  "bandSize": 250,
+  "bands": 4,
+  "source": "https://www.newgeneralservicelist.com/new-academic-word-list"
+ },
+ {
+  "id": "tsl",
+  "name": "TSL",
+  "zh": "托业词",
+  "blurb": "1,250 words that sit on top of the NGSL for the TOEIC test.",
+  "count": 1250,
+  "bandSize": 250,
+  "bands": 5,
+  "source": "https://www.newgeneralservicelist.com/toeic-service-list"
+ },
+ {
+  "id": "bsl",
+  "name": "BSL",
+  "zh": "商务词",
+  "blurb": "1,744 business words that sit on top of the NGSL.",
+  "count": 1744,
+  "bandSize": 500,
+  "bands": 4,
+  "source": "https://www.newgeneralservicelist.com/business-service-list"
+ }
+]

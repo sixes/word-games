@@ -1,0 +1,10 @@
+{
+	"name": "Wordwave 词浪",
+	"short_name": "词浪",
+	"description": "Word puzzles built from the most frequent English words.",
+	"start_url": "/",
+	"display": "standalone",
+	"background_color": "#0a0d24",
+	"theme_color": "#0a0d24",
+	"icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

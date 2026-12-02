@@ -1,0 +1,37 @@
+{
+ "ngsl": {
+  "words": 2809,
+  "playable": 1993,
+  "inGrids": 1747,
+  "puzzles": 1066,
+  "daily": 926
+ },
+ "ngsl_s": {
+  "words": 720,
+  "playable": 625,
+  "inGrids": 473,
+  "puzzles": 256,
+  "daily": 217
+ },
+ "nawl": {
+  "words": 957,
+  "playable": 408,
+  "inGrids": 319,
+  "puzzles": 264,
+  "daily": 230
+ },
+ "tsl": {
+  "words": 1250,
+  "playable": 553,
+  "inGrids": 457,
+  "puzzles": 365,
+  "daily": 328
+ },
+ "bsl": {
+  "words": 1744,
+  "playable": 724,
+  "inGrids": 604,
+  "puzzles": 476,
+  "daily": 431
+ }
+}
